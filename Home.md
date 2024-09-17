@@ -1,1 +1,2 @@
 Welcome to the cc17-3k-orpilla-christopher-pract0 wiki! here lies the documentation of this practice activity.
+>[prac0-KotlinBasics-Documentation](https://github.com/Jubibani/cc17-3k-orpilla-christopher-pract0/wiki/Practice:-0-Kotlin-Basics-Documentation)
