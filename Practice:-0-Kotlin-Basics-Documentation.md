@@ -339,7 +339,7 @@ it returns, this line of code. in which
 
 ![image](https://github.com/user-attachments/assets/edcb0b2d-4f16-4753-9796-c5cde3274185))
 
-## Part 2
+## Part 3
 
 <aside>
 📢
