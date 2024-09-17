@@ -1,1 +1,1 @@
-Welcome to the cc17-3k-orpilla-christopher-pract0 wiki!
+Welcome to the cc17-3k-orpilla-christopher-pract0 wiki! here lies the documentation of this practice activity.
